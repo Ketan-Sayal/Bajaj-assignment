@@ -1,0 +1,1 @@
+{"root":["./src/app.ts","./src/index.ts","./src/controllers/bfhlcontroller.ts","./src/controllers/healthcontroller.ts","./src/routes/bfhlroutes.ts","./src/utils/apiresponse.ts","./src/utils/aiservice.ts","./src/utils/mathematics.ts","./src/utils/validators.ts"],"version":"5.9.3"}

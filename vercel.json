@@ -1,0 +1,13 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "env": {
+    "GOOGLE_GEMINI_API_KEY": {
+      "description": "Google Gemini API Key for AI operations"
+    },
+    "OFFICIAL_EMAIL": {
+      "description": "Official Chitkara University email",
+      "default": "demo@chitkara.edu.in"
+    }
+  }
+}
