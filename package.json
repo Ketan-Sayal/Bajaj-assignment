@@ -4,7 +4,7 @@
   "description": "Chitkara University BFHL REST API",
   "main": "dist/index.js",
   "scripts": {
-    "start": "node ./dist/index.js",
+    "start": "node ./dist/src/index.js",
     "build": "tsc -b",
     "dev": "npm run build && npm run start",
     "test": "echo \"Error: no test specified\" && exit 1"
